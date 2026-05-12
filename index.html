@@ -84,6 +84,7 @@
     <div class="player">
         <select id="trackSelector" onchange="changeTrack()">
             <option value="audio_content/beautiful_fragrance.mp3">beautiful_fragrance.mp3</option>
+            <option value="audio_content/avicii_loop_1.mp3">avicii_loop_1.mp3</option>
             <option value="audio_content/icouldbetheone_risset_mix.mp3">icouldbetheone_risset_mix.mp3</option>
         </select>
         <br><br>
@@ -169,8 +170,8 @@
     <script>
         // Function to randomly select an image from image_sequence folder
         function setRandomImage() {
-            // There are 34 images numbered 1.jpg through 34.jpg
-            const randomNumber = Math.floor(Math.random() * 34) + 1;
+            // There are 42 images numbered 0.jpg through 41.jpg
+            const randomNumber = Math.floor(Math.random() * 42);
             const imagePath = `image_sequence/${randomNumber}.jpg`;
             
             const imageElement = document.getElementById('randomImage');
